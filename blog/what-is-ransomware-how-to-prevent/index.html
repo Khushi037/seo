@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is Ransomware and How to Prevent It Effectively</title>
+  <meta name="description" content="Understand what ransomware is, how infections spread, and how everyday users and small businesses can prevent data loss with backups and patching.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shieldwise-cyber.org/blog/what-is-ransomware-how-to-prevent/">
+  <meta name="theme-color" content="#0B1F3A">
+
+  <meta property="og:site_name" content="ShieldWise">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What Is Ransomware and How to Prevent It Effectively">
+  <meta property="og:description" content="Understand what ransomware is, how infections spread, and how everyday users and small businesses can prevent data loss with backups and patching.">
+  <meta property="og:url" content="https://shieldwise-cyber.org/blog/what-is-ransomware-how-to-prevent/">
+  <meta property="og:image" content="https://shieldwise-cyber.org/images/cybersecurity-awareness-og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ShieldWise Cybersecurity Awareness Guide">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is Ransomware and How to Prevent It Effectively">
+  <meta name="twitter:description" content="Understand what ransomware is, how infections spread, and how everyday users and small businesses can prevent data loss with backups and patching.">
+  <meta name="twitter:image" content="https://shieldwise-cyber.org/images/cybersecurity-awareness-og.png">
+
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <style>*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:1rem;line-height:1.68;color:#1E293B;background:#fff}
+img,svg,picture{display:block;max-width:100%;height:auto}
+.skip-link{position:absolute;left:-9999px;top:0;z-index:1000;background:#0B1F3A;color:#fff;padding:.75rem 1.25rem;font-weight:700}
+.skip-link:focus{left:0}
+.container{width:100%;max-width:1160px;margin-inline:auto;padding-inline:1.25rem}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(11,31,58,.98);border-bottom:1px solid rgba(94,234,212,.2)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.25rem}
+.brand-link{display:inline-flex;align-items:center;gap:.65rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.2rem}
+.nav-toggle{display:inline-flex;align-items:center;gap:.4rem;background:#112A4C;color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:6px;padding:.5rem .85rem;font-weight:600}
+.primary-nav{display:none}
+@media(min-width:900px){.nav-toggle{display:none}.primary-nav{display:block}.nav-list{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:.25rem}.nav-link{display:block;padding:.45rem .7rem;color:#F1F5F9;text-decoration:none;font-weight:600;font-size:.95rem}.nav-cta{display:inline-block;margin-left:.4rem;background:#2DD4BF;color:#071528;padding:.45rem .95rem;border-radius:6px;font-weight:700;text-decoration:none;font-size:.92rem}}
+.section-dark,.page-banner{background:linear-gradient(155deg,#071528 0%,#0B1F3A 60%,#0D3549 100%);color:#F1F5F9}
+.hero{padding-block:3.25rem 4rem}
+.page-banner{padding-block:2.5rem 2.75rem;border-bottom:3px solid #2DD4BF}
+.hero-grid{display:grid;gap:2.25rem;align-items:center}
+@media(min-width:860px){.hero-grid{grid-template-columns:1.1fr .9fr;gap:3rem}}
+h1{color:#0B1F3A;line-height:1.25;margin-top:0;font-size:clamp(1.85rem,3.6vw,2.75rem);margin-bottom:1rem}
+.section-dark h1,.page-banner h1{color:#fff}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:#0F766E;margin-bottom:.5rem}
+.section-dark .eyebrow,.page-banner .eyebrow{color:#5EEAD4}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.78rem 1.35rem;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid transparent}
+.btn-accent{background:#2DD4BF;color:#071528}
+.btn-outline-light{border-color:rgba(255,255,255,.45);color:#fff}
+.quiz-card{min-height:32rem}</style>
+  <link rel="stylesheet" href="/css/styles.min.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"What Is Ransomware and How to Prevent It: A Practical Guide","description":"Understand what ransomware is, how infections spread, and how everyday users and small businesses can prevent data loss with backups and patching.","image":"https://shieldwise-cyber.org/images/blog/ransomware-321-backup-rule.webp","author":{"@type":"Person","name":"Marcus Patel"},"publisher":{"@type":"Organization","name":"ShieldWise","logo":{"@type":"ImageObject","url":"https://shieldwise-cyber.org/images/icon-512.png"}},"datePublished":"2026-10-18","dateModified":"2026-11-25","mainEntityOfPage":{"@type":"WebPage","@id":"https://shieldwise-cyber.org/blog/what-is-ransomware-how-to-prevent/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://shieldwise-cyber.org/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://shieldwise-cyber.org/blog/"},{"@type":"ListItem","position":3,"name":"What Is Ransomware and How to Prevent It: A Practical Guide","item":"https://shieldwise-cyber.org/blog/what-is-ransomware-how-to-prevent/"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="/">
+        <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true">
+          <path d="M32 4L8 14v17c0 15.2 10.2 28.1 24 31 13.8-2.9 24-15.8 24-31V14L32 4z" fill="#0F766E"/>
+          <path d="M23 32.5l6.2 6.2L42 25.5" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>ShieldWise</span>
+      </a>
+      <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span>Menu</span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Home</a></li><li><a class="nav-link" href="/threats-guide/">Threats Guide</a></li><li><a class="nav-link" href="/safety-tips/">Safety Tips</a></li><li><a class="nav-link" href="/blog/" aria-current="page">Blog</a></li><li><a class="nav-link" href="/quiz/">Quiz</a></li><li><a class="nav-link" href="/faq/">FAQ</a></li><li><a class="nav-link" href="/about/">About</a></li>
+          <li><a class="nav-cta" href="/quiz/">Take Quiz</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">What Is Ransomware and How to Prevent It: A Practical Guide</li></ol></nav>
+        <span class="eyebrow">Malware &amp; Backups</span>
+        <h1>What Is Ransomware and How to Prevent It: A Practical Guide</h1>
+        <p class="lead">Ransomware locks away family photos, student theses, and small-business records in minutes. Prevention is dramatically cheaper and safer than recovery.</p>
+      </div>
+    </section>
+    
+    <article class="section">
+      <div class="container article-layout">
+        <div class="article-content">
+          <div class="article-meta-bar">
+            <span><strong>Author:</strong> Marcus Patel, Small Business IT Advisor</span>
+            <span><strong>Published:</strong> <time datetime="2026-10-18">October 18, 2026</time></span>
+            <span><strong>Last Updated:</strong> <time datetime="2026-11-25">November 25, 2026</time></span>
+            <span><strong>Reading Time:</strong> 6 min read</span>
+          </div>
+
+          <figure class="article-figure">
+            <picture>
+              <source srcset="/images/blog/ransomware-321-backup-rule.avif" type="image/avif">
+              <source srcset="/images/blog/ransomware-321-backup-rule.webp" type="image/webp">
+              <img src="/images/blog/ransomware-321-backup-rule.webp" alt="Diagram illustrating the 3-2-1 backup strategy with three copies, two media types, and one offline copy" width="800" height="450" loading="lazy">
+            </picture>
+            <figcaption>The 3-2-1 backup rule ensures you can wipe infected systems and restore clean files without paying criminals.</figcaption>
+          </figure>
+
+          
+      <div class="callout">
+        <h2>Key Takeaways</h2>
+        <ul>
+          <li>Ransomware is malicious software that encrypts files and demands payment for the decryption key.</li>
+          <li>Most infections begin with phishing attachments, cracked software downloads, or exposed remote desktop logins.</li>
+          <li>The 3-2-1 backup rule—keeping at least one offline or immutable copy—neutralizes ransomware leverage.</li>
+          <li>Prompt software updates and least-privilege user accounts dramatically shrink the blast radius.</li>
+        </ul>
+      </div>
+
+      <p>Imagine turning on your laptop before an exam or Monday client meeting only to find every document renamed with an unreadable extension and a ransom note demanding cryptocurrency within 48 hours. That scenario is ransomware—one of the most disruptive cyber threats facing households, students, and small businesses today.</p>
+
+      <h2>What Is Ransomware?</h2>
+      <p>Ransomware is a category of malware that encrypts files on your computer, external drives, or shared network folders so you can no longer open them. Modern criminal groups also practice <strong>double extortion</strong>: before locking your system, they quietly steal sensitive tax records, student files, or customer databases and threaten to leak them publicly unless you pay.</p>
+      <p>Because ransomware targets data availability and confidentiality at the same time, paying a ransom never guarantees safety. According to <a href="https://www.cisa.gov/stopransomware" target="_blank" rel="noopener noreferrer">CISA StopRansomware</a>, victims who pay often receive broken decryption tools, get targeted again, or still see their stolen data sold online.</p>
+
+      <h2>How Ransomware Spreads</h2>
+      <p>Ransomware rarely appears out of thin air. Criminals rely on a few repeatable entry paths:</p>
+      <ul>
+        <li><strong>Phishing emails and malicious attachments:</strong> Fake invoices, shipping notices, or PDF viewers that silently execute a downloader script.</li>
+        <li><strong>Pirated software and browser extensions:</strong> "Free" cracked versions of paid design, gaming, or office tools frequently bundle info-stealers and ransomware payloads.</li>
+        <li><strong>Unpatched software vulnerabilities:</strong> Delaying operating system, router, or browser updates leaves known security holes open for automated scanning bots.</li>
+        <li><strong>Weak remote access:</strong> Small businesses running Remote Desktop Protocol (RDP) without multi-factor authentication or VPN protection are prime targets for automated brute-force logins.</li>
+      </ul>
+
+      <h2>How to Prevent Ransomware: 6 High-Impact Defenses</h2>
+
+      <h3>1. Implement the 3-2-1 Backup Rule</h3>
+      <p>Backups are your ultimate insurance policy. Keep <strong>3 total copies</strong> of important data, stored on <strong>2 different media types</strong> (such as your laptop SSD plus an external drive or cloud storage), with at least <strong>1 copy kept completely offline or immutable</strong>.</p>
+      <p>Why offline? If an external USB backup drive stays plugged into your computer all day, ransomware will encrypt the backup drive right alongside your main disk. Unplugging your external drive after backing up—or enabling versioned, immutable cloud history—keeps a clean recovery point untouchable.</p>
+
+      <h3>2. Turn On Automatic Updates Everywhere</h3>
+      <p>Enable automatic security updates for Windows, macOS, iOS, Android, your web browser, and office software. For small businesses, ensure network firewalls and NAS storage devices receive timely firmware patches.</p>
+
+      <h3>3. Use Standard (Non-Admin) Daily Accounts</h3>
+      <p>Create a separate administrator account for installing software and use a standard user account for everyday browsing, email, and coursework. Limiting administrative privileges stops many malware strains from modifying system-wide files.</p>
+
+      <h3>4. Harden Remote Access and Cloud Accounts</h3>
+      <p>Small teams should never expose Remote Desktop directly to the public internet. Place remote access behind a VPN and enforce <a href="/blog/what-is-two-factor-authentication/">two-factor authentication</a> on every remote, email, and cloud backup login.</p>
+
+      <h3>5. Keep Built-In Endpoint Protection Enabled</h3>
+      <p>Modern built-in protections like Windows Security (with Controlled Folder Access) and macOS Gatekeeper block known ransomware behaviors. Avoid disabling security warnings to run unverified downloads.</p>
+
+      <h3>6. Train Everyone Who Shares the Network</h3>
+      <p>One impulsive click on a shared family PC or small-office workstation can spread ransomware across mapped network drives. Encourage everyone to read our <a href="/blog/how-to-spot-phishing-email/">Phishing Detection Guide</a> and follow our <a href="/safety-tips/">Everyday Safety Tips</a>.</p>
+
+      <h2>What to Do If You Suspect a Ransomware Infection</h2>
+      <p>Speed matters if you see sudden file renaming, high disk activity, or a ransom note:</p>
+      <ol>
+        <li><strong>Disconnect immediately:</strong> Unplug Ethernet cables and turn off Wi-Fi and Bluetooth to prevent the malware from spreading to shared drives or coworkers’ laptops.</li>
+        <li><strong>Do not reboot repeatedly or delete logs:</strong> Photograph the ransom screen for reporting, and leave the system powered off or isolated until an IT professional inspects it.</li>
+        <li><strong>Check free decryption projects:</strong> Before assuming files are gone, check reputable resources such as the No More Ransom project or report the incident to <a href="https://www.cisa.gov/stopransomware" target="_blank" rel="noopener noreferrer">CISA</a> and local cybercrime authorities.</li>
+        <li><strong>Wipe and restore from clean backups:</strong> Reinstall the operating system from trusted media, rotate all passwords stored on that device, and restore data from your offline backup.</li>
+      </ol>
+      <p>Building strong backup and patching habits today ensures ransomware remains a minor inconvenience instead of a catastrophe.</p>
+
+      <h2>Real-World Ransomware Scenarios: Home, Campus &amp; Small Business</h2>
+      <p>Understanding how ransomware plays out in everyday environments helps you spot weak links before an attacker does:</p>
+      <ul>
+        <li><strong>Students and researchers:</strong> A student downloads a cracked statistical tool or PDF editor before midterms. Within minutes, an info-stealer grabs saved campus logins while ransomware encrypts the local thesis folder and any synced cloud drive folder mounted on the laptop. Keeping a separate offline flash drive or versioned cloud history restores the work in minutes.</li>
+        <li><strong>Families and freelancers:</strong> A freelancer receives a realistic email claiming an unpaid client invoice is attached as a ZIP file. Opening it runs a hidden script that encrypts years of family photos and tax records. Because their external hard drive was unplugged except during weekly backups, only the last few days of draft work are affected.</li>
+        <li><strong>Small retail or medical offices:</strong> A five-person office leaves Remote Desktop open on a shared server so an owner can check billing from home. Automated scanners brute-force a weak password overnight, deploy ransomware across shared accounting files, and demand thousands of dollars. Placing remote access behind a VPN with MFA closes that entry point permanently.</li>
+      </ul>
+
+      <h2>Common Ransomware Myths Debunked</h2>
+      <p><strong>Myth 1: "Macs and phones cannot get ransomware."</strong> While Windows remains the largest target for traditional file-encrypting ransomware, macOS infostealers, malicious configuration profiles, and browser-based extortion scams target Apple and Android users every day. Cloud-account lockouts hit every platform equally.</p>
+      <p><strong>Myth 2: "Cloud sync like OneDrive or Google Drive is automatically a backup."</strong> Syncing copies deletions and encryptions instantly across devices unless you have versioning enabled and know how to roll back before the retention window expires. Always combine cloud versioning with a disconnected local drive for true resilience.</p>
+      <p><strong>Myth 3: "I am too small for criminals to care about."</strong> Ransomware is largely automated. Bots scan millions of IP addresses and send bulk phishing lures indiscriminately, targeting anyone with an unpatched service or an impulsive click. Ready to inspect your current readiness? Take our <a href="/quiz/">Cybersecurity Awareness Quiz</a>.</p>
+    
+
+          <section class="section" style="padding-bottom:0;" aria-labelledby="related-articles-heading">
+            <h2 id="related-articles-heading">Related Articles</h2>
+            <div class="card-grid card-grid-2">
+              
+      <article class="card">
+        <div class="card-meta"><span class="badge">Phishing &amp; Scams</span><span>6 min read</span></div>
+        <h3><a href="/blog/how-to-spot-phishing-email/">How to Spot a Phishing Email: 9 Warning Signs and Real Examples</a></h3>
+        <p>Phishing remains the number one starting point for personal account takeovers and small-business breaches. Here is how to inspect any suspicious message in under 30 seconds.</p>
+        <a class="card-link" href="/blog/how-to-spot-phishing-email/">Read article &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="card-meta"><span class="badge">Passwords &amp; 2FA</span><span>6 min read</span></div>
+        <h3><a href="/blog/how-to-create-strong-password/">How to Create a Strong Password You Can Actually Remember</a></h3>
+        <p>Forget awkward symbol swaps like &quot;P@ssw0rd1!&quot;. Modern password security relies on length, randomness, and never reusing the same login twice.</p>
+        <a class="card-link" href="/blog/how-to-create-strong-password/">Read article &rarr;</a>
+      </article>
+      <article class="card">
+        <div class="card-meta"><span class="badge">Network Safety</span><span>6 min read</span></div>
+        <h3><a href="/blog/is-public-wifi-safe/">Is Public Wi-Fi Safe? Risks, Myths, and How to Stay Protected</a></h3>
+        <p>Airport lounges, campus cafes, and hotels make working on the go convenient—but open wireless networks also invite simple traps. Know what HTTPS protects and what it does not.</p>
+        <a class="card-link" href="/blog/is-public-wifi-safe/">Read article &rarr;</a>
+      </article>
+            </div>
+          </section>
+        </div>
+
+        <aside aria-label="Article resources and quick actions">
+          <div class="sidebar-box">
+            <h2>Quick Self-Check</h2>
+            <p>Ready to test what you learned? Take our 10-question awareness quiz.</p>
+            <a class="btn btn-primary" style="width:100%;" href="/quiz/">Take the Security Quiz</a>
+          </div>
+          <div class="sidebar-box">
+            <h2>Essential Guides</h2>
+            <ul class="sidebar-list">
+              <li><a href="/threats-guide/">Common Cyber Threats Guide</a></li>
+              <li><a href="/safety-tips/">Everyday Best Practices Checklist</a></li>
+              <li><a href="/faq/">Cybersecurity Awareness FAQ</a></li>
+              <li><a href="/blog/">Browse All Blog Articles</a></li>
+            </ul>
+          </div>
+          <div class="sidebar-box">
+            <h2>Authoritative Sources</h2>
+            <ul class="sidebar-list">
+              <li><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener noreferrer">CISA Secure Our World</a></li>
+              <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework</a></li>
+              <li><a href="https://safety.google/" target="_blank" rel="noopener noreferrer">Google Safety Center</a></li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </article>
+    
+  <section class="section" aria-labelledby="newsletter-heading">
+    <div class="container">
+      <div class="newsletter-box">
+        <div>
+          <span class="eyebrow">Stay Ahead of New Scams</span>
+          <h2 id="newsletter-heading">Get Monthly Cybersecurity Awareness Alerts</h2>
+          <p>Receive plain-English scam warnings, seasonal safety checklists, and practical tips for households, students, and small businesses.</p>
+        </div>
+        <form class="newsletter-form" data-newsletter-form novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <div class="newsletter-form-row">
+            <input id="newsletter-email" name="email" type="email" class="newsletter-input" placeholder="you@example.com" autocomplete="email" required>
+            <button type="submit" class="btn btn-accent">Subscribe</button>
+          </div>
+          <p style="font-size:0.84rem;color:#CBD5E1;margin:0;">No spam or tracking pixels. Review our <a href="/privacy-policy/" style="color:#5EEAD4;">Privacy Policy</a>.</p>
+          <div class="form-status hidden" data-newsletter-status role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-heading">ShieldWise</h2>
+          <p>Plain-language cybersecurity awareness training and practical guides built for everyday internet users, students, and small businesses.</p>
+          <p><a href="/contact/" style="color:#5EEAD4;">Contact &amp; Feedback</a></p>
+        </div>
+        <div>
+          <h2 class="footer-heading">Core Guides</h2>
+          <ul class="footer-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/threats-guide/">Cyber Threats Guide</a></li>
+            <li><a href="/safety-tips/">Everyday Safety Tips</a></li>
+            <li><a href="/quiz/">Cybersecurity Self-Check Quiz</a></li>
+            <li><a href="/faq/">Frequently Asked Questions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Featured Articles</h2>
+          <ul class="footer-links">
+            <li><a href="/blog/">All Blog Articles</a></li>
+            <li><a href="/blog/how-to-spot-phishing-email/">How to Spot a Phishing Email</a></li>
+            <li><a href="/blog/what-is-ransomware-how-to-prevent/">What Is Ransomware?</a></li>
+            <li><a href="/blog/how-to-create-strong-password/">How to Create a Strong Password</a></li>
+            <li><a href="/blog/is-public-wifi-safe/">Is Public Wi-Fi Safe?</a></li>
+            <li><a href="/blog/what-is-two-factor-authentication/">Two-Factor Authentication Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading">Trust &amp; Resources</h2>
+          <ul class="footer-links">
+            <li><a href="/about/">About Our Mission</a></li>
+            <li><a href="/privacy-policy/">Privacy Policy</a></li>
+            <li><a href="https://www.cisa.gov/secure-our-world" target="_blank" rel="noopener noreferrer">CISA Secure Our World</a></li>
+            <li><a href="https://www.nist.gov/cyberframework" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework</a></li>
+            <li><a href="https://safety.google/" target="_blank" rel="noopener noreferrer">Google Safety Center</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p style="margin:0;">&copy; 2026 ShieldWise Cybersecurity Awareness. Educational resource — no tracking cookies used.</p>
+        <p style="margin:0;"><a href="/sitemap.xml" style="color:#5EEAD4;">XML Sitemap</a> &middot; <a href="/privacy-policy/" style="color:#5EEAD4;">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/main.min.js" defer></script>
+</body>
+</html>

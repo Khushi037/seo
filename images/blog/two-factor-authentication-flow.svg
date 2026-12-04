@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="mfaTitle">
+  <title id="mfaTitle">How Two-Factor Authentication Protects Your Account</title>
+  <rect width="800" height="450" rx="16" fill="#0B1F3A"/>
+  <rect x="28" y="28" width="744" height="394" rx="12" fill="#112A4C" stroke="#1E467A" stroke-width="2"/>
+  <text x="400" y="76" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="700">Two-Factor Authentication (2FA) Defense Flow</text>
+  <!-- Step 1 -->
+  <rect x="52" y="128" width="205" height="236" rx="12" fill="#0F2D52" stroke="#38BDF8" stroke-width="2"/>
+  <text x="154" y="166" text-anchor="middle" fill="#7DD3FC" font-family="system-ui, sans-serif" font-size="14" font-weight="700">FACTOR 1</text>
+  <text x="154" y="196" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Something You Know</text>
+  <text x="154" y="238" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Unique password or</text>
+  <text x="154" y="260" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">passphrase</text>
+  <rect x="82" y="294" width="144" height="42" rx="8" fill="#1E3A5F"/>
+  <text x="154" y="320" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="15">••••••••••••</text>
+  <!-- Plus -->
+  <text x="278" y="252" text-anchor="middle" fill="#2DD4BF" font-family="system-ui, sans-serif" font-size="34" font-weight="700">+</text>
+  <!-- Step 2 -->
+  <rect x="300" y="128" width="205" height="236" rx="12" fill="#0F2D52" stroke="#2DD4BF" stroke-width="2"/>
+  <text x="402" y="166" text-anchor="middle" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="14" font-weight="700">FACTOR 2</text>
+  <text x="402" y="196" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Something You Have</text>
+  <text x="402" y="238" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Authenticator app,</text>
+  <text x="402" y="260" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">FIDO2 key, or passkey</text>
+  <rect x="330" y="294" width="144" height="42" rx="8" fill="#0F766E"/>
+  <text x="402" y="320" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="16" font-weight="700">482 910</text>
+  <!-- Equals -->
+  <text x="526" y="252" text-anchor="middle" fill="#2DD4BF" font-family="system-ui, sans-serif" font-size="34" font-weight="700">=</text>
+  <!-- Result -->
+  <rect x="548" y="128" width="200" height="236" rx="12" fill="#0D3B3E" stroke="#2DD4BF" stroke-width="2"/>
+  <circle cx="648" cy="196" r="28" fill="#0F766E"/>
+  <path d="M636 196l8 8 16-16" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="648" y="252" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Verified Sign-In</text>
+  <text x="648" y="282" text-anchor="middle" fill="#CCFBF1" font-family="system-ui, sans-serif" font-size="14">Stolen passwords alone</text>
+  <text x="648" y="304" text-anchor="middle" fill="#CCFBF1" font-family="system-ui, sans-serif" font-size="14">cannot breach account</text>
+</svg>

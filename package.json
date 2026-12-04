@@ -1,0 +1,22 @@
+{
+  "name": "cybersecurity-awareness",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/minify-assets.mjs && node scripts/build-site.mjs",
+    "audit:lh": "node scripts/run-lighthouse.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "clean-css": "^5.3.3",
+    "html-minifier-terser": "^7.2.0",
+    "lighthouse": "^13.7.0",
+    "sharp": "^0.35.6",
+    "terser": "^5.51.4"
+  }
+}

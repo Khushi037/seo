@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shieldwise-cyber.org/sitemap.xml

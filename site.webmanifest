@@ -1,0 +1,23 @@
+{
+  "name": "ShieldWise — Cybersecurity Awareness Guide",
+  "short_name": "ShieldWise",
+  "description": "Practical cybersecurity awareness guides, threat breakdowns, safety checklists, and interactive quizzes for everyday internet users, students, and small businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

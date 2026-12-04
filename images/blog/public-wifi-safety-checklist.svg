@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="wifiTitle">
+  <title id="wifiTitle">Public Wi-Fi Risks vs Encrypted Connection</title>
+  <rect width="800" height="450" rx="16" fill="#0B1F3A"/>
+  <rect x="28" y="28" width="744" height="394" rx="12" fill="#112A4C" stroke="#1E467A" stroke-width="2"/>
+  <text x="400" y="76" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="25" font-weight="700">Staying Safe on Public Wi-Fi Networks</text>
+  <!-- Risks -->
+  <rect x="56" y="114" width="330" height="270" rx="12" fill="#271B2A" stroke="#F59E0B" stroke-width="2"/>
+  <text x="221" y="152" text-anchor="middle" fill="#FCD34D" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Common Hotspot Threats</text>
+  <text x="82" y="196" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">• Evil Twin lookalike hotspots</text>
+  <text x="82" y="234" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">• Unencrypted HTTP traffic snooping</text>
+  <text x="82" y="272" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">• Rogue login captive portals</text>
+  <text x="82" y="310" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">• Open local file-sharing ports</text>
+  <text x="82" y="348" fill="#FCD34D" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Never bank on unknown open Wi-Fi</text>
+  <!-- Defenses -->
+  <rect x="414" y="114" width="330" height="270" rx="12" fill="#0D2F3A" stroke="#2DD4BF" stroke-width="2"/>
+  <text x="579" y="152" text-anchor="middle" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Safe Public Wi-Fi Habits</text>
+  <text x="440" y="196" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">✓ Prefer your phone's cellular hotspot</text>
+  <text x="440" y="234" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">✓ Verify exact SSID with venue staff</text>
+  <text x="440" y="272" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">✓ Enable a trusted VPN + HTTPS-only</text>
+  <text x="440" y="310" fill="#E2E8F0" font-family="system-ui, sans-serif" font-size="15">✓ Turn off auto-join &amp; AirDrop/sharing</text>
+  <text x="440" y="348" fill="#5EEAD4" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Encrypt end-to-end before logging in</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="ransomTitle">
+  <title id="ransomTitle">The 3-2-1 Backup Rule for Ransomware Protection</title>
+  <rect width="800" height="450" rx="16" fill="#0B1F3A"/>
+  <rect x="28" y="28" width="744" height="394" rx="12" fill="#112A4C" stroke="#1E467A" stroke-width="2"/>
+  <text x="400" y="78" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="26" font-weight="700">The 3-2-1 Backup Strategy Against Ransomware</text>
+  <text x="400" y="106" text-anchor="middle" fill="#99F6E4" font-family="system-ui, -apple-system, sans-serif" font-size="15">Recover your files without paying a ransom</text>
+  <!-- Card 1 -->
+  <rect x="56" y="138" width="210" height="240" rx="12" fill="#0F2D52" stroke="#2DD4BF" stroke-width="2"/>
+  <circle cx="161" cy="190" r="30" fill="#0F766E"/>
+  <text x="161" y="199" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">3</text>
+  <text x="161" y="248" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Total Copies</text>
+  <text x="161" y="278" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">1 primary working file</text>
+  <text x="161" y="300" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">+ 2 separate backups</text>
+  <text x="161" y="322" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">kept up to date</text>
+  <!-- Card 2 -->
+  <rect x="295" y="138" width="210" height="240" rx="12" fill="#0F2D52" stroke="#2DD4BF" stroke-width="2"/>
+  <circle cx="400" cy="190" r="30" fill="#0F766E"/>
+  <text x="400" y="199" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">2</text>
+  <text x="400" y="248" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Media Types</text>
+  <text x="400" y="278" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Store on two distinct</text>
+  <text x="400" y="300" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">formats, e.g. external</text>
+  <text x="400" y="322" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">SSD + encrypted cloud</text>
+  <!-- Card 3 -->
+  <rect x="534" y="138" width="210" height="240" rx="12" fill="#0F2D52" stroke="#2DD4BF" stroke-width="2"/>
+  <circle cx="639" cy="190" r="30" fill="#0F766E"/>
+  <text x="639" y="199" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="28" font-weight="800">1</text>
+  <text x="639" y="248" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="18" font-weight="700">Offsite / Offline</text>
+  <text x="639" y="278" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">Unplugged drive or</text>
+  <text x="639" y="300" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">immutable cloud copy</text>
+  <text x="639" y="322" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="14">air-gapped from PC</text>
+</svg>
